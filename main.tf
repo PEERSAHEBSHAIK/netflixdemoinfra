@@ -3,7 +3,7 @@ provider "aws" {
   
 }
 
-resource "aws_instanc" "one" {
+resource "aws_instance" "one" {
     count = 4
     ami ="ami-0ecb62995f68bb549"
     instance_type="t3.micro"
